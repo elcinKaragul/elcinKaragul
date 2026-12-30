@@ -16,8 +16,8 @@ Off screen I play the drums and windsurf. I speak Turkish, English and a little 
 
 <p><img src="assets/h-done.svg" width="840" alt="Completed quests"></p>
 
-**🏆 [Space Game](https://github.com/Eldeirun/space-game)** · 2nd place, Jingle Web Jam 2026 · team<br>
-Keep a stranded crew alive until the ship lands. Made with JavaScript and Vite, with pixel-art graphics.
+**🏆 [Alien Christmas](https://eldeirun.itch.io/alien-christmas)** · 2nd place, Jingle Web Jam 2026 · team<br>
+Help four aliens reach Earth for Christmas. Made in 7 hours with JavaScript, Vite and AI assistance. [See the code](https://github.com/Eldeirun/space-game)
 
 **🧴 [Smart Skincare Companion](https://github.com/elcinKaragul/smart-skincare-companion)** · team<br>
 A web app that recommends skincare routines. Made with .NET 8, Blazor and SQL Server.
